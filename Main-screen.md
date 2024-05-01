@@ -1,4 +1,4 @@
-# Main screen
+# Главная
 ![image](https://github.com/GingerbreadhouseTeam/student_helper_mobile/assets/71603634/99798d02-f8f9-493e-89e7-8f235003a976)
 ![image](https://github.com/GingerbreadhouseTeam/student_helper_mobile/assets/71603634/530c5c93-0967-4620-9783-335a0df28824)
 
